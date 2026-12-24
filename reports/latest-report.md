@@ -3,7 +3,7 @@
 | Metric | Value |
 |--------|-------|
 | Status | PASSED ✅ |
-| Duration | 0.79s |
+| Duration | 0.51s |
 | Total Requests | 10 |
 | Total Assertions | 19 |
 | Passed | 19 |
